@@ -59,3 +59,6 @@ HOST-SUFFIX,vod-abematv.akamaized.net,日本
 HOST-SUFFIX,d1otoma47x30pg.cloudfront.net,日本
 HOST-SUFFIX,d2wy8f7a9ursnm.cloudfront.net,日本
 HOST-KEYWORD,abema,日本
+
+# NAME: Nikkei
+HOST-KEYWORD,nikkei,日本
