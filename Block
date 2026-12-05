@@ -76,7 +76,6 @@ DOMAIN-SUFFIX,bpapi.apple.com
 DOMAIN-SUFFIX,cssubmissions.apple.com
 DOMAIN-SUFFIX,fba.apple.com
 # iCloud 服务
-DOMAIN-SUFFIX,icloud.com
 DOMAIN-SUFFIX,icloud-content.com
 # Siri / 搜索
 DOMAIN-SUFFIX,guzzoni.apple.com
