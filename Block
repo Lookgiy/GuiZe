@@ -78,7 +78,6 @@ DOMAIN-SUFFIX,fba.apple.com
 # iCloud 服务
 DOMAIN-SUFFIX,icloud.com
 DOMAIN-SUFFIX,icloud-content.com
-DOMAIN-SUFFIX,gateway.icloud.com
 # Siri / 搜索
 DOMAIN-SUFFIX,guzzoni.apple.com
 DOMAIN-SUFFIX,smoot.apple.com
