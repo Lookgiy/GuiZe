@@ -89,3 +89,6 @@ HOST-SUFFIX,gsp-ssl.ls.apple.com,REJECT
 HOST-SUFFIX,gspe1-ssl.ls.apple.com,REJECT
 HOST-SUFFIX,gsp10-ssl.apple.com,REJECT
 HOST-SUFFIX,gsp64-ssl.ls.apple.com,REJECT
+
+#IP获取
+HOST-SUFFIX,api4.ipify.org,REJECT
