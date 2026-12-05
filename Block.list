@@ -76,7 +76,6 @@ HOST-SUFFIX,bpapi.apple.com,REJECT
 HOST-SUFFIX,cssubmissions.apple.com,REJECT
 HOST-SUFFIX,fba.apple.com,REJECT
 # iCloud 服务
-HOST-SUFFIX,icloud.com,REJECT
 HOST-SUFFIX,icloud-content.com,REJECT
 # Siri / 搜索
 HOST-SUFFIX,guzzoni.apple.com,REJECT
