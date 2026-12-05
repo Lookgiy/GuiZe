@@ -1,4 +1,28 @@
 #China
+#银行
+HOST-SUFFIX, 95599.cn, 中国
+HOST-SUFFIX, abchina.com.cn, 中国
+HOST-SUFFIX, bscabank.com, 中国
+HOST-SUFFIX, openaboc.cn, 中国
+HOST-SUFFIX, openaboc.com, 中国
+HOST-SUFFIX, openaboc.com.cn, 中国
+HOST-SUFFIX, icbc.com.cn, 中国
+HOST-SUFFIX, icbc.com, 中国
+HOST-SUFFIX, cmbchina.com, 中国
+HOST-SUFFIX, cmbchina.com.cn, 中国
+HOST-SUFFIX, ccb.com, 中国
+HOST-SUFFIX, ccb.com.cn, 中国
+HOST-SUFFIX, bocomm.com, 中国
+HOST-SUFFIX, bankcomm.com, 中国
+HOST-SUFFIX, psbc.com, 中国
+HOST-SUFFIX, cmbc.com.cn, 中国
+HOST-SUFFIX, ceb.com.cn, 中国
+HOST-SUFFIX, citic.com, 中国
+HOST-SUFFIX, ecitic.com, 中国
+HOST-SUFFIX, spdb.com.cn, 中国
+HOST-SUFFIX, pingan.com, 中国
+HOST-SUFFIX, pingan.com.cn, 中国
+
 #apllemusic
 HOST-SUFFIX,music.apple.com,中国
 HOST-SUFFIX,amp-api.music.apple.com,中国
