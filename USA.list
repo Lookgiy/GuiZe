@@ -64,6 +64,11 @@ HOST-SUFFIX,instagr.am,美国
 HOST-SUFFIX,instagram.com,美国
 HOST-KEYWORD,instagram,美国
 
+# NAME: X
+HOST-SUFFIX,twimg.com,美国
+HOST-SUFFIX,x.com,美国
+HOST-SUFFIX,grok.com,美国
+
 # NAME: PornHUB
 HOST-SUFFIX,gaytube.com,美国
 HOST-SUFFIX,iv-h.phncdn.com,美国
