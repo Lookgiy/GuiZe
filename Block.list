@@ -83,7 +83,6 @@ HOST-SUFFIX,smoot.apple.com,REJECT
 # Siri / 定位
 HOST-SUFFIX,gs-loc.apple.com,REJECT
 HOST-SUFFIX,gs-loc-cn.apple.com,REJECT
-HOST-SUFFIX,gsp-ssl.ls.apple.com,REJECT
 HOST-SUFFIX,gspe1-ssl.ls.apple.com,REJECT
 HOST-SUFFIX,gsp10-ssl.apple.com,REJECT
 
